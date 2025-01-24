@@ -1,10 +1,11 @@
-Astah Community, http://astah.net/editions/uml-new
-Programsko inženjerstvo, FER ZEMRIS, http://www.fer.hr/predmet/proinz
-PostgreSQL baza podataka, https://www.postgresql.org/
-React library, https://react.dev/
-Chakra UI, https://chakra-ui.com/
-Render platforma, https://render.com/
-MVC arhitektura - Model-View-Controller pattern, https://www.geeksforgeeks.org/mvc-design-pattern/
-OAuth 2.0, https://oauth.net/2/
-Postman API tool, https://www.postman.com/
-Https protokol, https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview
+
+1. Astah Community, [http://astah.net/editions/uml-new](http://astah.net/editions/uml-new)  
+2. Programsko inženjerstvo, FER ZEMRIS, [http://www.fer.hr/predmet/proinz](http://www.fer.hr/predmet/proinz)  
+3. PostgreSQL baza podataka, [https://www.postgresql.org/](https://www.postgresql.org/)  
+4. React library, [https://react.dev/](https://react.dev/)  
+5. Chakra UI, [https://chakra-ui.com/](https://chakra-ui.com/)  
+6. Render platforma, [https://render.com/](https://render.com/)  
+7. MVC arhitektura - Model-View-Controller pattern, [https://www.geeksforgeeks.org/mvc-design-pattern/](https://www.geeksforgeeks.org/mvc-design-pattern/)  
+8. OAuth 2.0, [https://oauth.net/2/](https://oauth.net/2/)  
+9. Postman API tool, [https://www.postman.com/](https://www.postman.com/)  
+10. Https protokol, [https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview](https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview)
