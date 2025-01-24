@@ -20,3 +20,5 @@
 | 2.0   | Dodani dijagrami stanja i aktivnosti u poglavlje "Arhitektura i dizajn sustava"                        | Sasha Lučić                          | 20.01.2025  |
 | 2.1   | Dodan dijagram razmještaja u poglavlje "Arhitektura komponenta i razmještaj"                           | Sasha Lučić                          | 15.01.2025  |
 | 2.2   | Dopunjeni dijagrami                                                                                    | Sasha Lučić                          | 22.01.2025  |
+| 2.3   | Dodano: Ispitivanje programskog rješenja, tehnologije za implementaciju aplikacije, zaključak i više   | Mislav Štrukelj             | 24.01.2025  |
+
