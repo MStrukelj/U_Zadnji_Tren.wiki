@@ -126,10 +126,11 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 * Popis literature
 * izrada prezentacije
 
-#Tablica aktivnosti
+# Tablica aktivnosti
 
 | Zadaci                           | Mislav Štrukelj | Dominik Papić | Marko Knez | Andrea Anđelković | Hana Morović | Luka Petrušić | Sasha Lučić |
 |----------------------------------|-----------------|---------------|------------|-------------------|--------------|---------------|-------------|
+| Upravljanje projektom            |                 |               |            |                   |              |               |             |
 | Opis projektnog zadatka          |                 |               |            |                   |              |               |             |
 | Funkcionalni zahtjevi            |                 |               |            |                   |              |               |             |
 | Opis pojedinih obrazaca          |                 |               |            |                   |              |               |             |
@@ -145,17 +146,12 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 | Korištene tehnologije i alati    |                 |               |            |                   |              |               |             |
 | Ispitivanje programskog rješenja |                 |               |            |                   |              |               |             |
 | Dijagram razmještaja             |                 |               |            |                   |              |               |             |
+| Upute za puštanje u pogon        |                 |               |            |                   |              |               |             |
 | Dnevnik sastajanja               |                 |               |            |                   |              |               |             |
 | Zaključak i budući rad           |                 |               |            |                   |              |               |             |
 | Popis literature                 |                 |               |            |                   |              |               |             |
-| Ukupno dokumentacija             |                 |               |            |                   |              |               |             |
-| Upravljanje projektom            |                 |               |            |                   |              |               |             |
-| Backend                          |                 |               |            |                   |              |               |             |
-| Frontend                         |                 |               |            |                   |              |               |             |
-| Deployment                       |                 |               |            |                   |              |               |             |
-| Istraživanje informacija/tehnologija |             |               |            |                   |              |               |             |
+| Dodatne stavke kako ste podijelili izradu aplikacije |             |               |            |                   |              |               |             |
+| Izrada početne stranice          |                 |               |            |                   |              |               |             |
 | Izrada baze podataka             |                 |               |            |                   |              |               |             |
-| Izrada dizajna aplikacije u Figmi|                 |               |            |                   |              |               |             |
-| Upute za puštanje u pogon        |                 |               |            |                   |              |               |             |
-| Ukupno razvoj projekta           |                 |               |            |                   |              |               |             |
-
+| Spajanje s bazom podataka        |                 |               |            |                   |              |               |             |
+| Izrada prezentacije              |                 |               |            |                   |              |               |             |
