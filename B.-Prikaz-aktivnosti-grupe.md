@@ -108,7 +108,14 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 * Dijagram obrazaca
 * Opis pojedinih obrazaca
 ## Andrea Anđelković
-* Frontend materijali + pocetna strana
+* Struktura frontenda
+* Frontend za predmete i materijale
+* Frontend za home page
+* Sidebar menu, dozvole i pristupi određenim stranicama
+* Frontend za statistiku
+* Frontend za obrazce obavijesti
+* Generacija rasporeda
+* Kontorla povezanosti frontenda
 ## Hana Morović
 * Frontend login + registracija
 ## Luka Petrušić
