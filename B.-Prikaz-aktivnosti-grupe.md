@@ -119,7 +119,7 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 ## Hana Morović
 * Frontend login + registracija
 * Frontend potvrde
-*Frontend upload materijala
+* Frontend upload materijala
 ## Luka Petrušić
 * Frontend chat
 * Frontend upravljanje korisnicima
