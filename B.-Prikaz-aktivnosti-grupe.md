@@ -109,13 +109,12 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Popis literature                 |                 |               |            |                   |              |               |             |
 | Ukupno dokumentacija             |                 |               |            |                   |              |               |             |
 | Upravljanje projektom            |                 |               |            |                   |              |               |             |
-| Back end                         |                 |               |            |                   |              |               |             |
-| Front end                        |                 |               |            |                   |              |               |             |
+| Backend                          |                 |               |            |                   |              |               |             |
+| Frontend                         |                 |               |            |                   |              |               |             |
 | Deployment                       |                 |               |            |                   |              |               |             |
 | Istraživanje informacija/tehnologija |             |               |            |                   |              |               |             |
 | Izrada baze podataka             |                 |               |            |                   |              |               |             |
-| Izrada dijagrama                 |                 |               |            |                   |              |               |             |
 | Izrada dizajna aplikacije u Figmi|                 |               |            |                   |              |               |             |
-| Ukupno razvoj projekta           |                 |               |            |                   |              |               |             |
 | Upute za puštanje u pogon        |                 |               |            |                   |              |               |             |
+| Ukupno razvoj projekta           |                 |               |            |                   |              |               |             |
 
