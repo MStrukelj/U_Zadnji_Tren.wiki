@@ -2,24 +2,24 @@
 
 ## Preduvjeti
 
--Java 17 
--Node.js 18
--PostgreSQL 16
--Docker 20.10
--Git 2.25
+* -Java 17 
+* -Node.js 18
+* -PostgreSQL 16
+* -Docker 20.10
+* -Git 2.25
 
 ## Preuzimanje izvornog koda
 
 ### Kloniranje repozitorija
 
-git clone https://github.com/MStrukelj/U_Zadnji_Tren.git
-cd U_Zadnji_Tren
+* git clone https://github.com/MStrukelj/U_Zadnji_Tren.git
+* cd U_Zadnji_Tren
 
 ### Instalacija ovisnosti
 
 Backend:
-cd IzvorniKod/eSkolskaKomunikacija
-./mvnw clean install
+* cd IzvorniKod/eSkolskaKomunikacija
+* ./mvnw clean install
 
 Frontend:
 cd IzvorniKod/eSkolskaKomunikacija/App/frontend
