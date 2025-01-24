@@ -86,14 +86,36 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 # Dijagram pregleda promjena 
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
 
-# Kjučni izazovi i rješenja
-
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+| Zadaci                           | Mislav Štrukelj | Dominik Papić | Marko Knez | Andrea Anđelković | Hana Morović | Luka Petrušić | Sasha Lučić |
+|----------------------------------|-----------------|---------------|------------|-------------------|--------------|---------------|-------------|
+| Opis projektnog zadatka          |                 |               |            |                   |              |               |             |
+| Funkcionalni zahtjevi            |                 |               |            |                   |              |               |             |
+| Opis pojedinih obrazaca          |                 |               |            |                   |              |               |             |
+| Dijagram obrazaca                |                 |               |            |                   |              |               |             |
+| Sekvencijski dijagrami           |                 |               |            |                   |              |               |             |
+| Opis ostalih zahtjeva            |                 |               |            |                   |              |               |             |
+| Arhitektura i dizajn sustava     |                 |               |            |                   |              |               |             |
+| Baza podataka                    |                 |               |            |                   |              |               |             |
+| Dijagram razreda                 |                 |               |            |                   |              |               |             |
+| Dijagram stanja                  |                 |               |            |                   |              |               |             |
+| Dijagram aktivnosti              |                 |               |            |                   |              |               |             |
+| Dijagram komponenti              |                 |               |            |                   |              |               |             |
+| Korištene tehnologije i alati    |                 |               |            |                   |              |               |             |
+| Ispitivanje programskog rješenja |                 |               |            |                   |              |               |             |
+| Dijagram razmještaja             |                 |               |            |                   |              |               |             |
+| Dnevnik sastajanja               |                 |               |            |                   |              |               |             |
+| Zaključak i budući rad           |                 |               |            |                   |              |               |             |
+| Popis literature                 |                 |               |            |                   |              |               |             |
+| Ukupno dokumentacija             |                 |               |            |                   |              |               |             |
+| Upravljanje projektom            |                 |               |            |                   |              |               |             |
+| Back end                         |                 |               |            |                   |              |               |             |
+| Front end                        |                 |               |            |                   |              |               |             |
+| Deployment                       |                 |               |            |                   |              |               |             |
+| Istraživanje informacija/tehnologija |             |               |            |                   |              |               |             |
+| Izrada baze podataka             |                 |               |            |                   |              |               |             |
+| Izrada dijagrama                 |                 |               |            |                   |              |               |             |
+| Izrada dizajna aplikacije u Figmi|                 |               |            |                   |              |               |             |
+| Ukupno razvoj projekta           |                 |               |            |                   |              |               |             |
+| Upute za puštanje u pogon        |                 |               |            |                   |              |               |             |
 
