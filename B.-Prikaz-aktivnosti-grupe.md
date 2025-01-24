@@ -135,7 +135,7 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 |----------------------------------|-----------------|---------------|------------|-------------------|--------------|---------------|-------------|
 | Upravljanje projektom            |                 |               |            |                   |              |               |             |
 | Opis projektnog zadatka          |                 |               |            |                   |              |               |             |
-| Funkcionalni zahtjevi            |                 |               |            |                   |              |               |             |
+| Funkcionalni zahtjevi            |                 |               |        1    |                   |              |               |             |
 | Opis pojedinih obrazaca          |                 |               |            |                   |              |               |  5           |
 | Dijagram obrazaca                |                 |               |            |                   |              |               |  6           |
 | Sekvencijski dijagrami           |                 |               |            |                   |              |               |   7          |
@@ -147,14 +147,14 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 | Dijagram aktivnosti              |                 |               |            |                   |              |               |   4          |
 | Dijagram komponenti              |                 |               |            |                   |              |               |             |
 | Korištene tehnologije i alati    |                 |               |            |                   |              |               |             |
-| Ispitivanje programskog rješenja |                 |               |            |                   |              |               |             |
+| Ispitivanje programskog rješenja |                 |               |        1    |                   |              |               |             |
 | Dijagram razmještaja             |                 |               |            |                   |              |               |  4           |
 | Upute za puštanje u pogon        |                 |               |            |                   |              |               |             |
 | Dnevnik sastajanja               |                 |               |            |                   |              |               |   2          |
 | Zaključak i budući rad           |                 |               |            |                   |              |               |    2         |
 | Popis literature                 |                 |               |            |                   |              |               | 1            |
 | Dodatne stavke kako ste podijelili izradu aplikacije |             |               |            |                   |              |               |             |
-| Izrada početne stranice          |                 |               |            |                   |              |               |             |
+| Izrada početne stranice          |                 |               |        15    |                   |              |               |             |
 | Izrada baze podataka             |                 |               |            |                   |              |               |             |
-| Spajanje s bazom podataka        |                 |               |            |                   |              |               |             |
+| Spajanje s bazom podataka        |                 |               |         5   |                   |              |               |             |
 | Izrada prezentacije              |                 |               |            |                   |              |               |     3        |
