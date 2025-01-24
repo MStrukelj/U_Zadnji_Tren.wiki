@@ -9,3 +9,4 @@
 8. OAuth 2.0, [https://oauth.net/2/](https://oauth.net/2/)  
 9. Postman API tool, [https://www.postman.com/](https://www.postman.com/)  
 10. Https protokol, [https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview](https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview)
+11. Dijagram komponenti, [https://www.mindonmap.com/hr/blog/uml-component-diagram/)
