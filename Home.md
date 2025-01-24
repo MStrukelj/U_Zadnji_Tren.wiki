@@ -7,3 +7,5 @@ Tim: <TG09.4>
 Ime tima: U_Zadnji_Tren
 
 Nastavnik: Vlado Sruk
+
+Link aplikacije: https://frontend-latest-1126.onrender.com/
