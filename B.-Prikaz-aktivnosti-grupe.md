@@ -166,3 +166,5 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 | Izrada baze podataka             |                 |               |            |                   |              |               |             |
 | Spajanje s bazom podataka        |                 |               |            |                   |              |               |             |
 | Izrada prezentacije              |                 |               |            |                   |              |               |             |
+| Frontend                         |                 |               |            |                   |              |               |             |
+| Backend                          |                 |               |            |                   |              |               |             |
