@@ -4,43 +4,86 @@ _**Kontinuirano osvježavanje**_
 
 U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
 Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
-1. sastanak
-* Datum: u ovom formatu: 16. listopada 2024.
-* Prisustvovali: Svi
-* Teme sastanka:
-> * dogovor uloga
-2. sastanak
-* Datum: u ovom formatu: 23. listopada 2024.
-* Prisustvovali: Svi 
-* Teme sastanka:
-> * funkcijski i nefunkcijski zahtjevi
-3. sastanak
-* Datum: u ovom formatu: 5. studenoga 2024.
-* Prisustvovali: Svi osim Luke 
-* Teme sastanka:
-> * podjela posla
-4. sastanak
-* Datum: u ovom formatu: 10. studenoga 2024.
-* Prisustvovali: Svi osim Luke
-* Teme sastanka:
-> * komentiranje napravljenog i diskusija što bi moglo bolje
-5. sastanak
-* Datum: u ovom formatu: 12. studenoga 2024.
-* Prisustvovali: Svi osim Luke
-* Teme sastanka:
-> * komentiranje napravljenog i diskusija što bi moglo bolje
-# Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
+# Dnevnik sastanaka
 
-# Tablica aktivnosti
+## Sastanak  
+**Datum:** 16. listopada 2024.  
+**Prisustvovali:** Svi  
+**Teme sastanka:**  
+- Dogovor uloga u projektu  
+- Rasprava o početnim idejama za realizaciju projekta  
 
-_**Kontinuirano osvježavanje**_
+## Sastanak  
+**Datum:** 23. listopada 2024.  
+**Prisustvovali:** Svi  
+**Teme sastanka:**  
+- Funkcijski i nefunkcijski zahtjevi  
+- Dogovor oko prioriteta ključnih funkcionalnosti  
 
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
+## Sastanak  
+**Datum:** 5. studenoga 2024.  
+**Prisustvovali:** Svi osim Luke  
+**Teme sastanka:**  
+- Podjela posla među članovima tima  
+- Definiranje rokova za prve zadatke  
+
+## Sastanak  
+**Datum:** 10. studenoga 2024.  
+**Prisustvovali:** Svi osim Luke  
+**Teme sastanka:**  
+- Komentiranje dosad napravljenog rada  
+- Diskusija o mogućim poboljšanjima i izmjenama  
+
+## Sastanak  
+**Datum:** 12. studenoga 2024.  
+**Prisustvovali:** Svi osim Luke  
+**Teme sastanka:**  
+- Daljnje komentiranje napravljenog rada  
+- Rasprava o tehničkim izazovima i potencijalnim rješenjima  
+
+## Sastanak  
+**Datum:** 13. prosinca 2024.  
+**Prisustvovali:** Svi osim Hane  
+**Teme sastanka:**  
+- Pregled arhitekture i dizajna sustava  
+- Početak rasprave o dijagramima stanja i komponenti  
+
+## Sastanak  
+**Datum:** 9. siječnja 2025.  
+**Prisustvovali:** Svi osim S. Lučića  
+**Teme sastanka:**  
+- Završni pregled tehničke dokumentacije  
+- Dogovor o daljnjim koracima u razvoju i rasporedu zadataka  
+
+## Sastanak  
+**Datum:** 12. siječnja 2025.  
+**Prisustvovali:** Svi osim Kneza i Luke  
+**Teme sastanka:**  
+- Rasprava o implementaciji dijagrama aktivnosti i razmještaja  
+- Prijedlozi za optimizaciju baze podataka  
+
+## Sastanak  
+**Datum:** 14. siječnja 2025.  
+**Prisustvovali:** Svi  
+**Teme sastanka:**  
+- Pregled trenutnog statusa projekta  
+- Dogovor o izradi prezentacije za završni pregled projekta  
+
+## Sastanak  
+**Datum:** 17. siječnja 2025.  
+**Prisustvovali:** Svi  
+**Teme sastanka:**  
+- Rasprava o završnoj verziji dokumentacije  
+- Prijedlozi za budući rad i proširenja sustava  
+
+## Sastanak  
+**Datum:** 24. siječnja 2025.  
+**Prisustvovali:** Svi osim Hane  
+**Teme sastanka:**  
+- Završni pregled projekta prije isporuke  
+- Dogovor o detaljima završne prezentacije  
+
+
 
 ## Mislav Štrukelj
 * Upravljanje projektom
@@ -83,9 +126,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 * Popis literature
 * izrada prezentacije
 
-
-# Dijagram pregleda promjena 
-
+#Tablica aktivnosti
 
 | Zadaci                           | Mislav Štrukelj | Dominik Papić | Marko Knez | Andrea Anđelković | Hana Morović | Luka Petrušić | Sasha Lučić |
 |----------------------------------|-----------------|---------------|------------|-------------------|--------------|---------------|-------------|
